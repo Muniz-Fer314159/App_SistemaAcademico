@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SistemaAcademicoProjetoMarcal.Pages.PageCursoPesquisar"
+             Title="Pagina Cursos" BackgroundColor="#121212">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Label Text="Cursos Cadastrados"
+                FontSize="26"
+                FontAttributes="Bold"
+                TextColor="White"
+                HorizontalOptions="Center"
+                Margin="0,10,0,10"/>
+
+            <Button x:Name="BtnCadastrarCurso"
+                 Text="Cadastrar Novo Curso"
+                 Clicked="BtnCadastrarCurso_Clicked"
+                 BackgroundColor="#1DB954"
+                 TextColor="White"
+                 CornerRadius="25"
+                 HeightRequest="45"
+                 FontAttributes="Bold"
+                 Margin="0,0,0,10"/>
+
+            <Entry x:Name="EtrPesquisarCurso"
+                Placeholder="Pesquisar por nome da disciplina..."
+                BackgroundColor="#1e1e1e"
+                TextColor="White"
+                PlaceholderColor="Gray"
+                FontSize="16"
+                Margin="0,0,0,10"
+                HeightRequest="45"
+                TextChanged="EtrPesquisarCurso_TextChanged"/>
+
+            <CollectionView x:Name="collectionViewCurso"
+                         HeightRequest="500"
+             Margin="0,0,0,20">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Frame BorderColor="#333"
+                            CornerRadius="15"
+                            Padding="15"
+                            Margin="0,0,0,15"
+                            BackgroundColor="#1e1e1e"
+                            HasShadow="True">
+
+                            <VerticalStackLayout Spacing="6">
+                                <Label Text="{Binding Curnome}"
+                                    FontSize="20"
+                                    FontAttributes="Bold"
+                                    TextColor="White"/>
+
+                                <Label Text="{Binding Cursigla}"
+                                    FontSize="16"
+                                    TextColor="#aaaaaa"/>
+
+                                <Label Text="{Binding CurObservacao}"
+                                    FontSize="14"
+                                    TextColor="#888888"/>
+
+                                <HorizontalStackLayout Spacing="10" Margin="0,10,0,0">
+                                    <Button Text="Editar"
+                                         BackgroundColor="#FF9800"
+                                         TextColor="Black"
+                                         CommandParameter="{Binding}"
+                                         FontAttributes="Bold"
+                                         CornerRadius="10"
+                                         Clicked="BtnEditar_Clicked"/>
+
+                                    <Button Text="Excluir"
+                                         BackgroundColor="#D32F2F"
+                                         TextColor="White"
+                                         CommandParameter="{Binding}"
+                                         FontAttributes="Bold"
+                                         CornerRadius="10"
+                                         Clicked="BtnExcluir_Clicked"/>
+                                </HorizontalStackLayout>
+                            </VerticalStackLayout>
+                        </Frame>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

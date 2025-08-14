@@ -1,0 +1,197 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"  
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"  
+             x:Class="SistemaAcademicoProjetoMarcal.MainPage"  
+             BackgroundColor="#121212"
+             Title="Tela Inícial">
+
+    <ScrollView>
+
+        <VerticalStackLayout Padding="20" Spacing="25" VerticalOptions="Center">
+
+            <Frame  
+                WidthRequest="150"  
+                HeightRequest="150"  
+                CornerRadius="80"  
+                IsClippedToBounds="True"  
+                BorderColor="Gray"  
+                Padding="0"  
+                HorizontalOptions="Center"  
+                VerticalOptions="Center">
+
+                <Image  
+                        x:Name="ProfileImage"  
+                        Aspect="AspectFill"  
+                        WidthRequest="150"  
+                        HeightRequest="150"/>
+
+            </Frame>
+
+            <Button x:Name="BtnCarregarImagem"  
+                    Text="Carregue uma foto"  
+                    BackgroundColor="Transparent"  
+                    TextColor="DodgerBlue"  
+                    BorderColor="DodgerBlue"  
+                    BorderWidth="2"  
+                    CornerRadius="20"  
+                    Padding="10,5"  
+                    FontAttributes="Bold"  
+                    Clicked="OnSelectPhotoClicked"/>
+
+            <Label Text="Seja Muito Bem-Vindo"  
+                   FontSize="28"  
+                   FontAttributes="Bold"  
+                   HorizontalOptions="Center"  
+                   TextColor="White"  
+                   Margin="0,20,0,10"/>
+
+            <Label Text="Escolha o item que deseja editar:"  
+                   FontSize="18"  
+                   TextColor="#CCCCCC"  
+                   HorizontalOptions="Center" />
+
+            <CarouselView x:Name="carouselView"  
+              IndicatorView="indicatorView"  
+              HeightRequest="240"  
+              IsScrollAnimated="True"  
+              HorizontalOptions="Center"  
+              CurrentItemChanged="CarouselView_CurrentItemChanged">
+
+                <CarouselView.ItemsSource>
+                    <x:Array Type="{x:Type x:String}">
+                        <x:String>Períodos</x:String>
+                        <x:String>Cursos</x:String>
+                        <x:String>Disciplinas</x:String>
+                    </x:Array>
+                </CarouselView.ItemsSource>
+
+                <CarouselView.ItemTemplate>
+                    <DataTemplate>
+                        <Frame CornerRadius="20"  
+                               Padding="40"  
+                               Margin="10"  
+                               BackgroundColor="#1E1E1E"  
+                               HasShadow="True"  
+                               BorderColor="White">
+                            <VerticalStackLayout Spacing="38" HorizontalOptions="Center">
+
+                                <Label Text="{Binding .}"  
+                                       FontSize="24"  
+                                       TextColor="White"  
+                                       HorizontalOptions="Center" />
+
+                                <Button Text="Gerenciar"  
+                                        BackgroundColor="#4CAF50"  
+                                        TextColor="White"  
+                                        CornerRadius="15"  
+                                        WidthRequest="200"  
+                                        HeightRequest="50"  
+                                        Clicked="Button_Clicked"  
+                                        CommandParameter="{Binding .}"/>
+
+                            </VerticalStackLayout>
+                        </Frame>
+                    </DataTemplate>
+                </CarouselView.ItemTemplate>
+            </CarouselView>
+
+            <IndicatorView x:Name="indicatorView"  
+                           IndicatorColor="Gray"  
+                           SelectedIndicatorColor="#4CAF50"  
+                           HorizontalOptions="Center" />
+
+            <VerticalStackLayout Padding="30" Spacing="25" BackgroundColor="#121212">
+
+                <BoxView HeightRequest="1"
+                         Color="White"
+                         HorizontalOptions="Fill"
+                         Margin="0,10"
+                         WidthRequest="350"/>
+
+                <Label Text="Resumo Geral"
+           FontSize="28"
+           FontAttributes="Bold"
+           TextColor="White"
+           HorizontalOptions="Center"
+           Margin="0,0,0,20" />
+
+                <Grid ColumnDefinitions="*,*" RowDefinitions="Auto,Auto"
+          ColumnSpacing="25" RowSpacing="25">
+
+                    <Frame BackgroundColor="#1F1F1F"
+               CornerRadius="20"
+               Padding="25"
+               HasShadow="True"
+               Grid.Row="0" Grid.Column="0">
+                        <VerticalStackLayout Spacing="8">
+                            <Label Text="📚 Disciplinas"
+                       FontSize="17"
+                       FontAttributes="Bold"
+                       TextColor="White" />
+                            <Label x:Name="LblDisciplinas"
+                       FontSize="24"
+                       TextColor="#1DB954"
+                       FontAttributes="Bold" />
+                        </VerticalStackLayout>
+                    </Frame>
+
+                    <Frame BackgroundColor="#1F1F1F"
+               CornerRadius="20"
+               Padding="25"
+               HasShadow="True"
+               Grid.Row="0" Grid.Column="1">
+                        <VerticalStackLayout Spacing="8">
+                            <Label Text="🎓 Cursos"
+                       FontSize="17"
+                       FontAttributes="Bold"
+                       TextColor="White" />
+                            <Label x:Name="LblCursos"
+                       FontSize="24"
+                       TextColor="#1DB954"
+                       FontAttributes="Bold" />
+                        </VerticalStackLayout>
+                    </Frame>
+
+                    <Frame BackgroundColor="#1F1F1F"
+               CornerRadius="20"
+               Padding="25"
+               HasShadow="True"
+               Grid.Row="1" Grid.Column="0">
+                        <VerticalStackLayout Spacing="8">
+                            <Label Text="🗓️ Períodos"
+                       FontSize="17"
+                       FontAttributes="Bold"
+                       TextColor="White" />
+                            <Label x:Name="LblPeriodos"
+                       FontSize="24"
+                       TextColor="#1DB954"
+                       FontAttributes="Bold" />
+                        </VerticalStackLayout>
+                    </Frame>
+
+                    <Frame BackgroundColor="#1F1F1F"
+               CornerRadius="20"
+               Padding="25"
+               HasShadow="True"
+               Grid.Row="1" Grid.Column="1">
+                        <VerticalStackLayout Spacing="8">
+                            <Label Text="🔗 Disciplina Por Curso"
+                       FontSize="18"
+                       FontAttributes="Bold"
+                       TextColor="White" />
+                            <Label x:Name="LblDisciplinaCurso"
+                       FontSize="24"
+                       TextColor="#1DB954"
+                       FontAttributes="Bold" />
+                        </VerticalStackLayout>
+                    </Frame>
+
+                </Grid>
+            </VerticalStackLayout>
+        </VerticalStackLayout>
+
+
+
+    </ScrollView>  
+
+</ContentPage>

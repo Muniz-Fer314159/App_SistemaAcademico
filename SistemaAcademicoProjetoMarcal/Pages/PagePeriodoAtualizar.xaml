@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SistemaAcademicoProjetoMarcal.Pages.PagePeriodoAtualizar"
+             Title="Pagina Atualizar Periodo" BackgroundColor="#121212">
+    <ScrollView>
+        <VerticalStackLayout Padding="25" Spacing="20">
+
+            <Label Text="Editar Período"
+               FontSize="24"
+               FontAttributes="Bold"
+               HorizontalOptions="Center"
+               TextColor="White"
+               Margin="0,10,0,0"/>
+
+            <Entry x:Name="EtrSigla"
+               Placeholder="Sigla do Período"
+               BackgroundColor="#1e1e1e"
+               TextColor="White"
+               PlaceholderColor="Gray"
+ 
+               HeightRequest="45"/>
+
+            <Entry x:Name="EtrNome"
+               Placeholder="Nome do Período"
+               BackgroundColor="#1e1e1e"
+               TextColor="White"
+               PlaceholderColor="Gray"
+               HeightRequest="45"/>
+
+            <Button x:Name="BtnSalvar"
+                Text="Salvar Alterações"
+                Clicked="BtnSalvar_Clicked"
+                BackgroundColor="#FF9800"
+                TextColor="Black"
+                FontAttributes="Bold"
+                CornerRadius="20"
+                HeightRequest="50"/>
+
+            <Button x:Name="BtnCancelar" 
+                Text="Cancelar"
+                Clicked="BtnCancelar_Clicked"
+                BackgroundColor="#333333"
+                TextColor="White"
+                FontAttributes="Bold"
+                CornerRadius="20"
+                HeightRequest="45"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

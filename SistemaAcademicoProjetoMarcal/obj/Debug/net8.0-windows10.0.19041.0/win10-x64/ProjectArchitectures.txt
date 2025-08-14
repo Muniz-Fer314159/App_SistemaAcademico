@@ -1,0 +1,1 @@
+C:\SistemaAcademicoVersion4\SistemaAcademicoProjetoMarcal\SistemaAcademicoProjetoMarcal\SistemaAcademicoProjetoMarcal.csproj;x64

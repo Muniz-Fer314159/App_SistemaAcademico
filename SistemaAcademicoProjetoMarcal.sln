@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SistemaAcademicoProjetoMarcal", "SistemaAcademicoProjetoMarcal\SistemaAcademicoProjetoMarcal.csproj", "{252D0233-5AE1-408C-8B5A-C8453E551BFE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{252D0233-5AE1-408C-8B5A-C8453E551BFE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{252D0233-5AE1-408C-8B5A-C8453E551BFE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{252D0233-5AE1-408C-8B5A-C8453E551BFE}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{252D0233-5AE1-408C-8B5A-C8453E551BFE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{252D0233-5AE1-408C-8B5A-C8453E551BFE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{252D0233-5AE1-408C-8B5A-C8453E551BFE}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5DD113A6-1042-48B2-BB39-A86004137790}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell  
+    x:Class="SistemaAcademicoProjetoMarcal.AppShell"  
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"  
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"  
+    xmlns:pages="clr-namespace:SistemaAcademicoProjetoMarcal.Pages"  
+    xmlns:local="clr-namespace:SistemaAcademicoProjetoMarcal"  
+    Shell.FlyoutBehavior="Flyout"  
+    Shell.FlyoutBackgroundColor="#121212"  
+    Title="Sistema Acadêmico"  
+    Shell.TabBarIsVisible="True">  
+
+    <FlyoutItem FlyoutDisplayOptions="AsMultipleItems">  
+
+        <ShellContent  
+            Title="Home"  
+            ContentTemplate="{DataTemplate local:MainPage}"  
+            Route="MainPage"  
+            Icon="home.png"/>  
+
+        <ShellContent  
+            Title="Cursos"  
+            ContentTemplate="{DataTemplate pages:PageCursoPesquisar}"  
+            Route="PageCursoPesquisar"  
+            Icon="book.png"/>  
+
+        <ShellContent  
+            Title="Disciplinas"  
+            ContentTemplate="{DataTemplate pages:PageDisciplinaPesquisar}"  
+            Route="PageDisciplinaPesquisar"  
+            Icon="checklist.png"/>  
+
+        <ShellContent  
+            Title="Períodos"  
+            ContentTemplate="{DataTemplate pages:PagePeriodoPesquisar}"  
+            Route="PagePeriodoPesquisar"  
+            Icon="calendario.png"/>  
+
+        <ShellContent  
+            Title="Sobre"  
+            ContentTemplate="{DataTemplate pages:PageAbout}"  
+            Route="PageAbout"  
+            Icon="person.png"/>  
+
+    </FlyoutItem>  
+
+</Shell>
+
